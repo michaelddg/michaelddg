@@ -1,91 +1,73 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=889e7b&height=200&section=header&text=Michael%20Guimarães&fontSize=40&fontColor=ffffff&animation=fadeIn"/>
-
-# 👋 Olá, eu sou o Michael
+<img src="./assets/banner.svg" width="100%" alt="Michael Guimarães, desenvolvedor Front-End em Minas Gerais, Brasil"/>
 
 <p align="center">
-<img src="https://readme-typing-svg.herokuapp.com/?color=889e7b&size=28&center=true&vCenter=true&width=700&lines=Front-End+Developer;Estudando+HTML+CSS+JavaScript;Criando+interfaces+modernas;Aprendendo+animações+com+GSAP"/>
+  <a href="https://www.linkedin.com/in/michaelguimaraes-dev/"><img src="https://img.shields.io/badge/LinkedIn-51564e?style=for-the-badge" alt="LinkedIn"/></a>
+  <a href="mailto:michaelguimaraescontato@gmail.com"><img src="https://img.shields.io/badge/Email-51564e?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+  <a href="#projetos-em-destaque"><img src="https://img.shields.io/badge/Ver_projetos-889e7b?style=for-the-badge" alt="Ver projetos"/></a>
 </p>
 
----
+## Olá, eu sou o Michael 👋
 
-# 🚀 Sobre mim
+Sou desenvolvedor **Front-End** e gosto de criar interfaces modernas e interativas, em que a animação ajuda a contar a história da página.
 
-💻 Desenvolvedor **Front End** apaixonado por criar interfaces modernas e interativas.
+Trabalho com HTML, CSS, JavaScript e GSAP, e uso **React** e **Node.js** para ir além da página estática.
 
-🎯 Buscando minha **primeira oportunidade como desenvolvedor**
+🎯 **Desenvolvo sites profissionais para empresas e estou aberto a novas oportunidades.** Se você tem uma vaga ou um projeto, [vamos conversar](mailto:michaelguimaraescontato@gmail.com).
 
-📚 Atualmente estudando:
+## Tecnologias
 
-* HTML5
-* CSS3
-* JavaScript
-* GSAP
+**Front-End**
 
----
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![GSAP](https://img.shields.io/badge/GSAP-0E100F?style=for-the-badge&logo=gsap&logoColor=0AE448)
 
-# 🛠️ Tecnologias
+**Back-End**
 
-<p align="center">
+![Node.js](https://img.shields.io/badge/Node.js-5FA04E?style=for-the-badge&logo=nodedotjs&logoColor=white)
 
-<img height="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg"/>
-<img height="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg"/>
-<img height="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg"/>
-<img height="40" src="https://cdn.worldvectorlogo.com/logos/gsap-greensock.svg"/>
+## Projetos em destaque
 
-</p>
+Todos estão no ar. Os três primeiros são projetos profissionais, com código privado.
 
----
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://novo.treziacomunicacao.com.br/"><img src="./assets/trezia.webp" width="100%" alt="Página inicial do site da Trézia Comunicação"/></a>
+      <h3>Trézia Comunicação</h3>
+      <p>Site institucional de uma agência de marketing em São Paulo, com blog, apresentação da equipe e formulário de contato.</p>
+      <p><code>React</code> <code>Next.js</code> <code>Node.js</code> <code>GSAP</code></p>
+      <p><a href="https://novo.treziacomunicacao.com.br/"><b>Ver no ar</b></a></p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://agenciaclario.com.br/"><img src="./assets/clario.webp" width="100%" alt="Página inicial do site da Agência Clariô"/></a>
+      <h3>Agência Clariô</h3>
+      <p>Site institucional de uma agência de marketing estratégico em Betim (MG), em português, inglês e italiano, com blog e formulário de contato.</p>
+      <p><code>React</code> <code>Next.js</code> <code>Node.js</code> <code>GSAP</code></p>
+      <p><a href="https://agenciaclario.com.br/"><b>Ver no ar</b></a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://staura.com.br/"><img src="./assets/staura.webp" width="100%" alt="Página inicial do site da Staura"/></a>
+      <h3>Staura</h3>
+      <p>Site de uma empresa de segurança, portaria e serviços em São Paulo, voltado a pedidos de proposta.</p>
+      <p><code>HTML</code> <code>CSS</code> <code>JavaScript</code> <code>GSAP</code></p>
+      <p><a href="https://staura.com.br/"><b>Ver no ar</b></a></p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://strangerthings.michaelguimaraesdev.com.br/"><img src="./assets/stranger-things.webp" width="100%" alt="Página inicial da landing page Stranger Things"/></a>
+      <h3>Stranger Things: The Experience</h3>
+      <p>Projeto de estudo: landing page inspirada na série, com rolagem suave, efeito de profundidade e textos animados.</p>
+      <p><code>HTML</code> <code>CSS</code> <code>JavaScript</code> <code>GSAP</code></p>
+      <p><a href="https://strangerthings.michaelguimaraesdev.com.br/"><b>Ver no ar</b></a> · <a href="https://github.com/michaelddg/Stranger-Things"><b>Ver código</b></a></p>
+    </td>
+  </tr>
+</table>
 
-# 📊 Estatísticas do GitHub
+### Outros projetos
 
-<p align="center">
-
-<img height="170" src="https://github-readme-stats-sigma-five.vercel.app/api?username=michaelddg&show_icons=true&theme=tokyonight&hide_border=true"/>
-
-<img height="170" src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=michaelddg&layout=compact&theme=tokyonight&hide_border=true"/>
-
-</p>
-
----
-
-## 🔥 Sequência de Contribuições
-
-<p align="center">
-
-<img src="https://streak-stats.demolab.com?user=michaelddg&theme=tokyonight&hide_border=true"/>
-
-</p>
-
----
-
-# 📌 Projetos em destaque
-
-🚀 **Landing Page Stranger Things**
-Projeto inspirado na série utilizando **HTML, CSS, JavaScript e GSAP**, focado em animações e interatividade.
-
-💻 **Portfólio Web**
-Site responsivo criado para apresentar meus projetos e habilidades como desenvolvedor Front End.
-
----
-
-# 🌐 Conecte-se comigo
-
-<p align="center">
-
-<a href="https://www.linkedin.com/in/michaelguimaraes-dev/">
-<img src="https://img.shields.io/badge/LinkedIn-889e7b?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-
-<a href="mailto:michaelguimaraescontato@gmail.com">
-<img src="https://img.shields.io/badge/Email-51564e?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
-
-</p>
-
----
-
-<p align="center">
-⭐ Sempre evoluindo e transformando ideias em experiências digitais através do código.
-</p>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=889e7b&height=120&section=footer"/>
+- **Portfólio Web**: site responsivo para apresentar meus projetos e habilidades.
+- **[Site de venda de ingressos](https://github.com/michaelddg/Site-de-venda-de-ingressos)**: meu primeiro projeto, feito com HTML e CSS.

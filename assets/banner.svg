@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 400" role="img" aria-labelledby="t d">
+  <title id="t">Michael Guimarães, desenvolvedor Front-End</title>
+  <desc id="d">Janela de código apresentando foco, stack, localização e status de Michael Guimarães.</desc>
+  <style>
+    .sans { font-family: "Segoe UI", -apple-system, "Helvetica Neue", Arial, sans-serif; }
+    .code { font-family: Consolas, "SF Mono", Menlo, "Liberation Mono", monospace; font-size: 19px; fill: #f1efe6; white-space: pre; }
+    .k { fill: #a9c298; } .s { fill: #e3bd8b; } .p { fill: #98a08f; }
+    .l { animation: in .5s ease-out both; }
+    .l1 { animation-delay: .3s } .l2 { animation-delay: .6s } .l3 { animation-delay: .9s }
+    .l4 { animation-delay: 1.2s } .l5 { animation-delay: 1.5s } .l6 { animation-delay: 1.8s }
+    .l7 { animation-delay: 2.1s } .l8 { animation-delay: 2.4s }
+    .cur { animation: blink 1.1s steps(1) infinite; }
+    @keyframes in { from { opacity: 0; transform: translateX(-10px) } to { opacity: 1; transform: none } }
+    @keyframes blink { 50% { opacity: 0 } }
+    @media (prefers-reduced-motion: reduce) { .l, .cur { animation: none } }
+  </style>
+
+  <rect width="1200" height="400" rx="18" fill="#2a2d28"/>
+
+  <g class="sans">
+    <text x="64" y="172" font-size="76" font-weight="700" fill="#f1efe6" letter-spacing="-2">Michael</text>
+    <text x="64" y="250" font-size="76" font-weight="700" fill="#a9c298" letter-spacing="-2">Guimarães</text>
+    <text x="67" y="304" font-size="27" fill="#d5d8cc">Desenvolvedor Front-End</text>
+  </g>
+
+  <rect x="600" y="48" width="544" height="304" rx="12" fill="#1c1e1b" stroke="#51564e"/>
+  <path d="M600 90H1144" stroke="#51564e"/>
+  <text class="code p" x="624" y="75" style="font-size:16px">michael.js</text>
+
+  <g class="code">
+    <text class="l l1" x="624" y="126"><tspan class="k">const</tspan> michael = {</text>
+    <text class="l l2" x="646" y="154">foco: <tspan class="s">"Interfaces que ganham vida"</tspan>,</text>
+    <text class="l l3" x="646" y="182">front: [<tspan class="s">"HTML"</tspan>, <tspan class="s">"CSS"</tspan>, <tspan class="s">"JavaScript"</tspan>,</text>
+    <text class="l l4" x="734" y="210"><tspan class="s">"React"</tspan>, <tspan class="s">"GSAP"</tspan>],</text>
+    <text class="l l5" x="646" y="238">back: [<tspan class="s">"Node.js"</tspan>],</text>
+    <text class="l l6" x="646" y="266">local: <tspan class="s">"Minas Gerais, Brasil"</tspan>,</text>
+    <text class="l l7" x="646" y="294">status: <tspan class="s">"Aberto a oportunidades"</tspan>,</text>
+    <text class="l l8" x="624" y="322">};</text>
+    <rect class="cur" x="652" y="306" width="10" height="20" fill="#a9c298"/>
+  </g>
+</svg>
