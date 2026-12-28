@@ -1,9 +1,11 @@
 <img src="./assets/banner.svg" width="100%" alt="Michael Guimarães, desenvolvedor Front-End em Minas Gerais, Brasil"/>
 
 <p align="center">
+  <a href="https://michaelguimaraesdev.com.br/"><img src="https://img.shields.io/badge/Meu_site-889e7b?style=for-the-badge" alt="Meu site"/></a>
   <a href="https://www.linkedin.com/in/michaelguimaraes-dev/"><img src="https://img.shields.io/badge/LinkedIn-51564e?style=for-the-badge" alt="LinkedIn"/></a>
   <a href="mailto:michaelguimaraescontato@gmail.com"><img src="https://img.shields.io/badge/Email-51564e?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
-  <a href="#projetos-em-destaque"><img src="https://img.shields.io/badge/Ver_projetos-889e7b?style=for-the-badge" alt="Ver projetos"/></a>
+  <a href="https://wa.me/5531991745682?text=Ol%C3%A1%2C%20Michael%21%20Vi%20seu%20perfil%20no%20GitHub%20e%20quero%20conversar."><img src="https://img.shields.io/badge/WhatsApp-51564e?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp"/></a>
+  <a href="#projetos-em-destaque"><img src="https://img.shields.io/badge/Ver_projetos-51564e?style=for-the-badge" alt="Ver projetos"/></a>
 </p>
 
 ## Olá, eu sou o Michael 👋
@@ -27,6 +29,14 @@ Trabalho com HTML, CSS, JavaScript e GSAP, e uso **React** e **Node.js** para ir
 **Back-End**
 
 ![Node.js](https://img.shields.io/badge/Node.js-5FA04E?style=for-the-badge&logo=nodedotjs&logoColor=white)
+
+## Meu site
+
+<a href="https://michaelguimaraesdev.com.br/"><img src="./assets/portfolio.webp" width="100%" alt="Página inicial do site de Michael Guimarães"/></a>
+
+Aqui apresento meus serviços e projetos: sites, lojas virtuais, aplicativos, sistemas sob medida e automações de WhatsApp. Feito com React e Next.js, em português e inglês.
+
+**[Visitar michaelguimaraesdev.com.br](https://michaelguimaraesdev.com.br/)**
 
 ## Projetos em destaque
 
@@ -67,7 +77,6 @@ Todos estão no ar. Os três primeiros são projetos profissionais, com código 
   </tr>
 </table>
 
-### Outros projetos
+### Onde tudo começou
 
-- **Portfólio Web**: site responsivo para apresentar meus projetos e habilidades.
-- **[Site de venda de ingressos](https://github.com/michaelddg/Site-de-venda-de-ingressos)**: meu primeiro projeto, feito com HTML e CSS.
+**[Site de venda de ingressos](https://github.com/michaelddg/Site-de-venda-de-ingressos)**: meu primeiro projeto, feito com HTML e CSS.
